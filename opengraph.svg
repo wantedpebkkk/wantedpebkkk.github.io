@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="80" y1="50" x2="1100" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10090D"/>
+      <stop offset="1" stop-color="#040305"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(460 300 -300 460 982 307)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#74182C" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#19080E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wordmark" x1="88" y1="225" x2="750" y2="315" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C2B2B5"/>
+      <stop offset=".58" stop-color="#A84B5E"/>
+      <stop offset="1" stop-color="#692335"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="0" cy="0" r="1" gradientTransform="matrix(0 178 -178 0 934 324)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#AA3048"/>
+      <stop offset=".48" stop-color="#671628"/>
+      <stop offset="1" stop-color="#170910"/>
+    </radialGradient>
+    <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse">
+      <path d="M46 0H0V46" stroke="#741C30" stroke-opacity=".14"/>
+    </pattern>
+    <filter id="eyeGlow" x="712" y="106" width="488" height="430" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#glow)" d="M0 0h1200v630H0z"/>
+  <path fill="url(#grid)" d="M0 0h1200v630H0z" opacity=".8"/>
+  <path d="M0 0h1200v8H0z" fill="#79243A"/>
+
+  <g opacity=".45" filter="url(#eyeGlow)">
+    <path d="M736 322c68-91 151-139 248-139s180 48 248 139c-68 91-151 139-248 139s-180-48-248-139Z" fill="#812038"/>
+  </g>
+  <path d="M748 322c64-76 143-116 236-116s172 40 236 116c-64 76-143 116-236 116s-172-40-236-116Z" fill="#10080D" stroke="#77233A" stroke-width="4"/>
+  <path d="M778 322c58-58 124-88 206-88s148 30 206 88c-58 58-124 88-206 88s-148-30-206-88Z" stroke="#AA4055" stroke-opacity=".42" stroke-width="2"/>
+  <circle cx="984" cy="322" r="105" fill="url(#iris)" stroke="#9D3046" stroke-width="3"/>
+  <circle cx="984" cy="322" r="80" stroke="#C25263" stroke-dasharray="2 12" stroke-opacity=".55" stroke-width="2"/>
+  <ellipse cx="984" cy="322" rx="27" ry="81" fill="#080609" stroke="#32101B" stroke-width="5"/>
+  <circle cx="1008" cy="281" r="10" fill="#B56B77" fill-opacity=".72"/>
+  <circle cx="1138" cy="323" r="5" fill="#B3445B"/>
+  <circle cx="830" cy="322" r="4" fill="#B3445B"/>
+  <circle cx="984" cy="223" r="4" fill="#B3445B"/>
+
+  <text x="88" y="107" fill="#A05263" font-family="monospace" font-size="17" letter-spacing="5">DISCORD COMMUNITIES / BOTS / OPERATIONS</text>
+  <text x="82" y="294" fill="url(#wordmark)" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-4">WANTEDPEBKKK</text>
+  <path d="M90 328h120" stroke="#86243B" stroke-width="4"/>
+  <text x="88" y="383" fill="#C0B4B6" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="600">Community Manager &amp; Bot Developer</text>
+  <text x="90" y="432" fill="#93878A" font-family="Arial, Helvetica, sans-serif" font-size="19">Building structured communities and useful Discord bots.</text>
+
+  <g font-family="monospace" font-size="15" letter-spacing="2">
+    <rect x="88" y="502" width="154" height="42" rx="2" fill="#190A10" stroke="#542033"/>
+    <text x="108" y="529" fill="#A95A6B">MINESTONE</text>
+    <rect x="258" y="502" width="114" height="42" rx="2" fill="#190A10" stroke="#542033"/>
+    <text x="278" y="529" fill="#A95A6B">DESTRIN</text>
+    <text x="1080" y="528" fill="#714450">WANTEDPEBKKK.GITHUB.IO</text>
+  </g>
+</svg>

@@ -1,3 +1,8 @@
 <svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="180" height="180" rx="36" fill="#FF3C00"/>
+<rect width="180" height="180" rx="36" fill="#0B0B12"/>
+<path d="M22 90C42 58 67 42 90 42C113 42 138 58 158 90C138 122 113 138 90 138C67 138 42 122 22 90Z" fill="#190D14" stroke="#741C2A" stroke-width="5"/>
+<circle cx="90" cy="90" r="32" fill="#8C1830"/>
+<circle cx="90" cy="90" r="23" fill="#D52A42"/>
+<ellipse cx="90" cy="90" rx="8" ry="25" fill="#09080D"/>
+<circle cx="98" cy="80" r="5" fill="#A95363"/>
 </svg>
